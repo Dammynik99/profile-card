@@ -1,0 +1,158 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    box-sizing: 0;
+    padding: 0;
+    margin: 0;
+    font-family: "Raleway", sans-serif;
+}
+
+.container{
+    width: 100%;
+    min-height: 100vh;
+    background-color: rgb(106, 157, 157);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.namebox{
+    background-color: azure;
+    color: rgb(58, 37, 11);
+    max-width: 500px;
+    padding: 10px 10px;
+    margin: auto;
+    display: flex;
+    border-right: 10px rgb(58, 37, 11) solid;
+    border-left: 10px rgb(58, 37, 11) solid;
+    border-radius: 5px;
+}
+.left-box{
+    flex-basis: 40%;
+    flex: 1;
+    border-right: 2px rgb(58, 37, 11) solid;
+    padding-right: 10px;
+    padding-left: 10px;
+    margin-top: 10px;
+}
+.right-box{
+    flex-basis: 60%;
+    flex: 1.5;
+    padding-left: 10px;
+}
+.left-box h1{
+    font-size: 18px;
+    font-weight: 700;
+    margin-top: 10px;
+
+
+}
+.left-box h2{
+    font-size: 15px;
+    line-height: 2.0;
+    font-weight: 500;
+    
+}
+.right-box {
+    line-height: 1.5;
+    margin-top: 20px;
+}
+.right-box{
+    .about h3{
+        font-size: 20px;
+        font-weight: 800;
+        margin-bottom: 10px;
+
+    }
+}
+.right-box{
+    .about p{
+        font-size: 14px;
+        font-weight: 500;
+
+    }
+}
+.right-box{
+    .about h4{
+        margin-top: 8px;
+        line-height: 2.0;
+        font-size: 15px;
+    }
+}.right-box .about h5{
+    margin: 10px;
+    font-size: 15px;
+}
+.right-box .icon a{
+    margin: 0 15px;
+    text-decoration: none;
+    color: rgb(97, 84, 84);
+    font-size: 20px;
+}
+ .right-box .icon a :hover{
+    color: black;
+    transition: 2s;
+ }
+ .left-box p{
+    margin-top: 10px;
+    line-height: 1.5;
+    font-size: 13px;
+    font-weight: 600;
+ }
+ @media (max-width: 480px){
+    .namebox{
+    width: 80%;
+    max-width: 400px;
+ }
+ ]
+ .left-box h1{
+    font-size: 15px;
+    font-weight: 700;
+    margin-top: 5px;
+}
+.left-box h2{
+    font-size: 12px;
+    line-height: 2.0;
+    font-weight: 500;
+}
+
+.right-box{
+    .about h3{
+        font-size: 15px;
+        font-weight: 800;
+        margin-bottom: 5px;
+    }
+}
+    .right-box{
+    .about p{
+        font-size: 12px;
+        font-weight: 500;
+    }
+}
+    .right-box{
+    .about h4{
+        margin-top: 5px;
+        line-height: 2.0;
+        font-size: 12px;
+    }
+}
+    .right-box {
+     .about h5{
+    margin: 5px;
+    font-size:12px;
+}
+    }
+  .right-box .icon a{
+    margin: 0 10px;
+    text-decoration: none;
+    color: rgb(97, 84, 84);
+    font-size: 15px;
+}
+.left-box p{
+    margin-top: 10px;
+    line-height: 1.5;
+    font-size: 10px;
+    font-weight: 600;
+ }
+
+  
